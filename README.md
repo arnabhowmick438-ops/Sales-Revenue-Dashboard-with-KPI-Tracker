@@ -4,7 +4,7 @@
 
 ## 🖼️ Dashboard Preview
 
-![Sales Analysis Dashboard](dashboard.png)
+<img width="1317" height="699" alt="dashboard" src="https://github.com/user-attachments/assets/70a2d99c-bb47-4ca7-808a-f80bd77c1bed" />
 
 ---
 
@@ -14,8 +14,6 @@ Data analysts frequently lose hours exporting CSVs, cleaning unstructured text, 
 By turning AI prompts into reusable custom worksheet functions (UDFs), analysts can enrich datasets, categorize qualitative feedback, and generate automated insights dynamically at scale without leaving the spreadsheet environment.
 
 ---
-
-<img width="1317" height="699" alt="dashboard" src="https://github.com/user-attachments/assets/70a2d99c-bb47-4ca7-808a-f80bd77c1bed" />
 
 
 ## 🏗️ Technical Architecture & Workflow
