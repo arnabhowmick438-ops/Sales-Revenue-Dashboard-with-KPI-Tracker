@@ -6,6 +6,28 @@
 
 <img width="1317" height="699" alt="dashboard" src="https://github.com/user-attachments/assets/70a2d99c-bb47-4ca7-808a-f80bd77c1bed" />
 
+### Key KPIs
+
+<img width="827" height="79" alt="kpi" src="https://github.com/user-attachments/assets/e9857e51-24d1-4387-a4e9-2945d38f9b7d" />
+
+### Slicers, Charts and Macro Buttons
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <b>Slicers</b><br><br>
+      <img width="180" alt="slicers" src="https://github.com/user-attachments/assets/27d3e52a-a058-4c00-a9a2-065619ee64d3" />
+    </td>
+    <td width="75%" valign="top">
+      <b>Charts</b><br><br>
+      <img width="600" alt="charts" src="https://github.com/user-attachments/assets/2be5a4e2-5f97-43bc-913f-70a659e10fa8" />
+      <br><br>
+      <b>Macro Buttons</b><br><br>
+      <img width="400" alt="macros" src="https://github.com/user-attachments/assets/945b0f00-8c38-4da2-a8d2-675ba2bcce44" />
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 📌 Executive Summary & Business Value
