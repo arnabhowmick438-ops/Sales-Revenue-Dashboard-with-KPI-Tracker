@@ -9,6 +9,11 @@ By turning AI prompts into reusable custom worksheet functions (UDFs), analysts 
 <img width="1317" height="699" alt="dashboard" src="https://github.com/user-attachments/assets/bbc64586-3ddc-447a-ad1e-5290188097cc" />
 
 
+
+
+
+
+
 🏗️ Technical Architecture & Workflow
 +-------------------+      +-----------------------+      +--------------------+
 |   Excel Sheet     | ---> |   Custom VBA Module   | ---> |   External AI API  |
