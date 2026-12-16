@@ -1,6 +1,21 @@
 # 📊 AI-Powered Excel Automation & Analytics Workbook
 
 > **Eliminating manual data processing in spreadsheets by embedding LLM capabilities directly into native Excel formulas via custom VBA.**
+>
+> ---
+
+## 📊 Project Overview
+
+| Details | Information |
+|---|---|
+| Project Type | Advanced Excel + VBA |
+| Dataset | 500 sales order records (Jan 2024 – Dec 2025) |
+| Tools | Excel, Pivot Tables, VBA Macros, Google Gemini API |
+| Dashboard | 4 KPI Cards (Sales, Profit, Margin %, Quantity) |
+| Charts | 9 Charts |
+| Filters | 3 Interactive Slicers (Month, Region, Year) |
+| Macro Buttons | 4 (Gemini Assistant, Refresh, Reset, Full Screen) |
+| AI Feature | Ask questions about the sales data using Gemini |
 
 ## 🖼️ Dashboard Preview
 
